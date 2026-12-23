@@ -4,14 +4,13 @@ metadata:
   namespace: default
   name: deny-from-other-namespaces
 spec:
-    podSelector:
-      matchLabels:
-        ingress:
+    podSelector: {}
+    ingress:
         - from:
           - namespaceSelector:
               matchLabels:
-                kubernetes.io/metadata.name: nwp-namespace
+                day: wednesday
             podSelector:
               matchLabels:
-                app: sleepy
+                app: "sleepy"
 

@@ -9,7 +9,7 @@ metadata:
 spec:
   containers:
   - name: nwp-nginx
-    image: nginx
+    image: bitnami/nginx
     imagePullPolicy: IfNotPresent
 ...
 
